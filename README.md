@@ -2,7 +2,7 @@
 
 Python 3.12 製の **Web・API 定期監視＆差分通知ツール** です。  
 YAML で定義した JSON API・RSS/Atom フィード・HTML ページを定期的に取得し、前回値との差分または条件一致を検知した際のみ **Discord Webhook（Embed 形式）** へ通知し、履歴を CSV に記録します。
-
+https://github.com/user-attachments/assets/ed45d8b7-e294-4251-9766-7da1a5de5aad
 ## 主な機能
 
 - **多様な監視ソースに対応**: `json`（ドット区切りキー）、`rss`（RSS/Atom フィード）、`html`（CSS セレクタ）
