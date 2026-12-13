@@ -1,0 +1,22 @@
+targets:
+  - name: "USD/JPY 為替レート監視（API例）"
+    url: "https://api.frankfurter.dev/v1/latest?from=USD&to=JPY"
+    type: "json"
+    selector_or_key: "rates.JPY"
+    condition:
+      mode: "threshold_below"
+      value: 160.0
+
+  - name: "Python 公式リリース監視（RSS/Atom例）"
+    url: "https://github.com/python/cpython/releases.atom"
+    type: "rss"
+    selector_or_key: "entry.title"
+    condition:
+      mode: "on_change"
+
+  - name: "商品価格監視デモ（HTML例）"
+    url: "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+    type: "html"
+    selector_or_key: "p.price_color"
+    condition:
+      mode: "on_change"
