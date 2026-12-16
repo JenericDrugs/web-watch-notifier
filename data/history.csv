@@ -1,3 +1,4 @@
 timestamp,name,old_value,new_value,url
 2026-12-14T00:19:49.422751+09:00,Python 公式リリース監視（RSS/Atom例）,,v3.15.3,https://github.com/python/cpython/releases.atom
 2026-12-14T00:19:50.692573+09:00,商品価格監視デモ（HTML例）,,£51.77,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
+2026-12-16T00:05:18.428971+00:00,Python 公式リリース監視（RSS/Atom例）,v3.15.3,v3.16.0a3,https://github.com/python/cpython/releases.atom
